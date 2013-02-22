@@ -1,8 +1,9 @@
+<pre>
 Rudimentary documentation for 3dpl
 3dpl the 3D programming langauge Copyright 2012 Usmar A. Padow (amigojapan) usmpadow@gmail.com
 
 This documentation describes the use of commands specific to 3dpl, 
-for more documentation, see http://docs.unity3d.com/Documentation/ScriptReference/ 
+for more documentation, see <a href=http://docs.unity3d.com/Documentation/ScriptReference/>http://docs.unity3d.com/Documentation/ScriptReference/</a> 
 Most Unity3D "JavaScript" commands should work in 3dpl, C# commands will not work in 3dpl.
 Also, most regular JavaScript commands also work in 3dpl, like for loops and while loops
 if statements function declarations and so on. There are some exceptions.
@@ -79,3 +80,4 @@ qb("a",0,0,0);
 //Update Function:
 mv("a",vars["myobj"].xspeed,0,0);
 
+</pre>

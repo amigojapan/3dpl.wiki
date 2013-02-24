@@ -3,6 +3,8 @@
 `
 everything goes in Declarations:
 
+everything goes in Declarations:
+
 //In 3dpl there is no built in repeat statement, 
 //instead we have for loops(it is possible to create a repeat statement, but that is out of the scope of this tutorial)
 //for loops
@@ -35,11 +37,10 @@ while(true) {
 
 }
 
-
-
 //Do until loops (checks the condition at the end of the loop)
 vars["a"]=0;
 do {
   vars["a"]=vars["a"]+1;
   qb("Cubes",vars["a"],0,0);
 } while (vars["a"]!=4);
+`

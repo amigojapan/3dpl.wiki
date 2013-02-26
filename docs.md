@@ -52,8 +52,17 @@ if(ex("mycube")){//do something}//will do something if  the cube called mycube e
 cs()//clear screen
 cs();//erases all cubes
 
-sc(name : String, x : float, y : float, z : float) {//Scale a cube
-//will document later
+sc(name : String, x : float, y : float, z : float) {//Scale a cube, changes the dimentions of a cube, it will multiply the size of a bube(1 by default) by the x y and z parameters.... you can make cubes of different sizes and shapes with this...  well, some of them will not be cubes, but 3d rectangles
+Examples:
+//How to make small cubes
+qb("halfcube",0,0,0);
+sc("halfcube",-0.5,-0.5,-0.5);
+//this could be used to say make pellets eaten by a larger packman
+
+//this will mae a cube that is half size
+qb("rectangle",5,0,0);
+sc("rectangle",3,1,0);
+//this could be useful to make a floor, insted of using many cubes, you can use 1 huge rectangle...  this will be much faster
 
 an(name : String, x : float, y : float, z : float)//Change euler angle, argument must be from 0 to 360 degrees
 //document later

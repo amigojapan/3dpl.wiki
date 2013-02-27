@@ -1,3 +1,4 @@
+<pre>
 Rudimentary documentation for 3dpl
 3dpl the 3D programming langauge Copyright 2012 Usmar A. Padow (amigojapan) usmpadow@gmail.com
 
@@ -110,3 +111,4 @@ var material = new Material (Shader.Find ("Transparent/Diffuse"));
     myobject.renderer.material.color.a = 0.5;
 
 `
+</pre>

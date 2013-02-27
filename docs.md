@@ -22,6 +22,8 @@ vars["x"]=5;//sets variable x to 5
 vars["a"]="my name is Usmar";//sets the a variable to "my name is Usmar"
 variables written in this way can be accessed in the update function as well
 Note: Named variables only available in the new binaries since 2013/02/15 17:50 Japan Time
+
+alpha(name : String, alpha_channel : float) {//sets alpha channel of a cube, Note: call after you set the color to a cube
 //Example:Makes a half transparent cube
 //make a red and blue blocks to see the contrast
 for(x=-5;x<0;x++) {
@@ -103,27 +105,6 @@ vars["myobj"]= new Test();
 qb("a",0,0,0);
 //Update Function:
 mv("a",vars["myobj"].xspeed,0,0);
-
-//Example of how to change the alpha channel of a cube, put in Declarations
-for(x=-5;x<0;x++) {
-  for(y=0;y<4;y++) {     
-    qb("blueblock",x,y,1);
-  }
-}cl("blueblock", Color.blue);
-for(x=0;x<5;x++) {
-  for(y=0;y<4;y++) {     
-    qb("redblock",x,y,1);
-  }
-}cl("redblock", Color.red);
-
-qb("mycube",-0.5,1.5,0);
-
-var myobject =  GameObject.Find ("mycube");
-var material = new Material (Shader.Find ("Transparent/Diffuse"));
-    material.color = Color.green;
-    // assign the material to the renderer
-    myobject.renderer.material = material;
-    myobject.renderer.material.color.a = 0.5;
 
 //How to make other shapes other than cubes
 //you can use any of the primitive types: Sphere Capsule Cylinder Cube Plane

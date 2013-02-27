@@ -22,6 +22,22 @@ vars["x"]=5;//sets variable x to 5
 vars["a"]="my name is Usmar";//sets the a variable to "my name is Usmar"
 variables written in this way can be accessed in the update function as well
 Note: Named variables only available in the new binaries since 2013/02/15 17:50 Japan Time
+//Example:Makes a half transparent cube
+//make a red and blue blocks to see the contrast
+for(x=-5;x<0;x++) {
+  for(y=0;y<4;y++) {     
+    qb("blueblock",x,y,1);
+  }
+}cl("blueblock", Color.blue);
+for(x=0;x<5;x++) {
+  for(y=0;y<4;y++) {     
+    qb("redblock",x,y,1);
+  }
+}cl("redblock", Color.red);
+
+qb("test",-0.5,1,0);
+cl("test", Color.green);
+alpha("test", 0.5);
 
 commands used in update function:
 

@@ -1,3 +1,4 @@
+<pre>
 Rudimentary documentation for 3dpl
 3dpl the 3D programming langauge Copyright 2012 Usmar A. Padow (amigojapan) usmpadow@gmail.com
 
@@ -8,7 +9,6 @@ Also, most regular JavaScript commands also work in 3dpl, like for loops and whi
 if statements function declarations and so on. There are some exceptions.
 
 commands used in declarations:
-<syntaxhighlight lang="JavaScript">
 qb(name : String,x,y,z); //create cube
 qb("mycube",0,0,0)
 
@@ -109,4 +109,4 @@ var material = new Material (Shader.Find ("Transparent/Diffuse"));
     myobject.renderer.material = material;
     myobject.renderer.material.color.a = 0.5;
 
- </syntaxhighlight>
+<pre>

@@ -57,7 +57,7 @@ Examples:
 //How to make small cubes
 qb("halfcube",0,0,0);
 sc("halfcube",-0.5,-0.5,-0.5);
-//this could be used to say make pellets eaten by a larger packman
+//this could be used to say make small pellets eaten by a larger pac-man
 
 //this will mae a cube that is half size
 qb("rectangle",5,0,0);

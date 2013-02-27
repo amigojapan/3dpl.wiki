@@ -109,4 +109,5 @@ var material = new Material (Shader.Find ("Transparent/Diffuse"));
     // assign the material to the renderer
     myobject.renderer.material = material;
     myobject.renderer.material.color.a = 0.5;
+
 </pre>

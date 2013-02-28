@@ -52,7 +52,7 @@ rt("mycube",10.0.0);//this will move the cube by 10 to the right each frame
 rt("camera",10.0.0);//this will move the camera by 10 to the right each frame
 
 cp(name : String, x : float, y : float, z : float)//sets the position of a cube
-cp("mycube",5.5.5);//this will set the position of a cube to x=5 y=5 z=5
+cp("mycube",5,5,5);//this will set the position of a cube to x=5 y=5 z=5
 
 cd(nameA : String, nameB : String)//Collision Detecter, returns true if first cube collides with recond cube, otherwise returns false
 if(cd("mycube1","mycube2")){//do something}//it will do something if mycube1 is colliding with mycube2

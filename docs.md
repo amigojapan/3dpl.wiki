@@ -10,10 +10,19 @@ if statements function declarations and so on. There are some exceptions.
 
 commands used in declarations:
 qb(name : String,x,y,z); //create cube
-qb("mycube",0,0,0)
+qb("mycube",0,0,0);
 
 cl(name : String,color_); //set a cube color
 cl("mycube",Color.green);
+
+function XMLObj(FileName:String,InstanceName:String, x:float, y:float, z:float)//Since Beta 2.0, Draws an object made in the Object editor
+//Example: Note, first you have to make an object called cross.xml in the object editor and save it before this example will work
+XMLObj("cross.xml","cross1",3,0,0);//creates the first instance of cross.xml at the coordinates provided
+XMLObj("cross.xml","cross2",-3,0,0);//creates the second instance of cross.xml at the coordinates provided
+
+sp(name : String, x:float, y:float, z:float)//Since Beta 2,0 Sets teh position of an cube or object to x y z ccoridinates
+sp("mycube",3,3,3); will move the cube to coordinates x 3 y 3 z 3
+sp("myXmlObjetInstance",3,3,3); will move myXmlObjetInstance to coordinates x 3 y 3 z 3
 
 Variables, regular variables can be used, but if you want to pass a variable from
 Declarations to Update function, you will need to use the vars "hash"
@@ -43,13 +52,15 @@ alpha("test", 0.5);
 
 commands used in update function:
 
-mv(name : String, x : float, y : float, z : float) //moves a cube by a certain ammount  
-mv("mycube",10.0.0);//this will move the cube by 10 to the right each frame
-mv("camera",10.0.0);//this will move the camera by 10 to the right each frame
+mv(name : String, x : float, y : float, z : float) //moves a cube (or Object) by a certain ammount  
+mv("mycube",10,0,0);//this will move the cube by 10 to the right each frame
+mv("camera",10,0,0);//this will move the camera by 10 to the right erotateach frame
+mv("myXmlObjectInstance",10,0,0);//this will move myXmlObjectInstance by 10 to the right each frame
 
-rt(name : String, x : float, y : float, z : float)//rotates a cube by a certain ammount
-rt("mycube",10.0.0);//this will move the cube by 10 to the right each frame
-rt("camera",10.0.0);//this will move the camera by 10 to the right each frame
+rt(name : String, x : float, y : float, z : float)//rotates a cube (or Object) by a certain ammount
+rt("mycube",10,0,0);//this will rotate the cube by 10 to the right each frame
+rt("camera",10,0,0);//this will rotate the camera by 10 to the right each frame
+rt("myXmlObjectInstance",10,0,0);//this will  myXmlObjectInstance by 10 to the right each frame
 
 cp(name : String, x : float, y : float, z : float)//sets the position of a cube
 cp("mycube",5,5,5);//this will set the position of a cube to x=5 y=5 z=5
@@ -57,9 +68,10 @@ cp("mycube",5,5,5);//this will set the position of a cube to x=5 y=5 z=5
 cd(nameA : String, nameB : String)//Collision Detecter, returns true if first cube collides with recond cube, otherwise returns false
 if(cd("mycube1","mycube2")){//do something}//it will do something if mycube1 is colliding with mycube2
 
-dl(name : String)//Deletes cube
+dl(name : String)//Deletes cube (or Object)
 dl("mycube");//deletes mycube
-
+dl("myXmlObjectInstance");//deletes myXmlObjectInstance
+ 
 eq(nameA : String,nameB : String)//set to equal position of a and rotation of a cube to that of the camera
 eq("mycube","camera");//this will set the position and rotation of the mycube to the position of the camera(it will no loger be visible because it is behind the camera)
 
@@ -69,7 +81,7 @@ if(ex("mycube")){//do something}//will do something if  the cube called mycube e
 cs()//clear screen
 cs();//erases all cubes
 
-sc(name : String, x : float, y : float, z : float) {//Scale a cube, changes the dimentions of a cube, it will multiply the size of a bube(1 by default) by the x y and z parameters.... you can make cubes of different sizes and shapes with this...  well, some of them will not be cubes, but 3d rectangles
+sc(name : String, x : float, y : float, z : float) {//Scale a cube (or object), changes the dimentions of a cube, it will multiply the size of a bube(1 by default) by the x y and z parameters.... you can make cubes of different sizes and shapes with this...  well, some of them will not be cubes, but 3d rectangles
 Examples:
 //How to make small cubes
 qb("halfcube",0,0,0);

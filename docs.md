@@ -15,7 +15,7 @@ qb("mycube",0,0,0);
 cl(name : String,color_); //set a cube color
 cl("mycube",Color.green);
 
-function XMLObj(FileName:String,InstanceName:String, x:float, y:float, z:float)//Since Beta 2.0, Draws an object made in the Object editor
+XMLObj(FileName:String,InstanceName:String, x:float, y:float, z:float)//Since Beta 2.0, Draws an object made in the Object editor
 //Example: Note, first you have to make an object called cross.xml in the object editor and save it before this example will work
 XMLObj("cross.xml","cross1",3,0,0);//creates the first instance of cross.xml at the coordinates provided the instace name is cross1
 XMLObj("cross.xml","cross2",-3,0,0);//creates the second instance of cross.xml at the coordinates provided the instace name is cross2

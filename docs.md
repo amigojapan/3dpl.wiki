@@ -16,11 +16,17 @@ cl(name : String,color_); //set a cube color
 cl("mycube",Color.green);
 
 tx(name : String, textureFilenameOrUrl : String, source : String, WrapOnSides:int)//since Beta 1.3 puts a texture on a cube, argumens are cube-name, Texture file name or URL, "File" or "Web" (to decide where to get the texture from), number of sides to wrap the texturearound 1 or 6.
-//Example, in declarations:
+//Example, in Declarations:
 qb("brick",0,0,0);
 tx("brick", "picasso.png", "File",1);
 alpha("brick",0.2);
 //in Update function
+rt("brick",100,100,100);
+//Example 2, in Declarations:
+qb("brick",0,0,0);
+tx("brick", "http://upload.wikimedia.org/wikipedia/commons/2/2b/Clouds.JPG", "Web",1);
+alpha("brick",0.5);
+//in Update function:
 rt("brick",100,100,100);
 
 XMLObj(FileName:String,InstanceName:String, x:float, y:float, z:float)//Since Beta 2.0, Draws an object made in the Object editor

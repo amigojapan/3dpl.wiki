@@ -15,6 +15,14 @@ qb("mycube",0,0,0);
 cl(name : String,color_); //set a cube color
 cl("mycube",Color.green);
 
+tx(name : String, textureFilenameOrUrl : String, source : String, WrapOnSides:int)//since Beta 1.3 puts a texture on a cube, argumens are cube-name, Texture file name or URL, "File" or "Web" (to decide where to get the texture from), number of sides to wrap the texturearound 1 or 6.
+//Example, in declarations:
+qb("brick",0,0,0);
+tx("brick", "picasso.png", "File",1);
+alpha("brick",0.2);
+//in Update function
+rt("brick",100,100,100);
+
 XMLObj(FileName:String,InstanceName:String, x:float, y:float, z:float)//Since Beta 2.0, Draws an object made in the Object editor
 //Example: Note, first you have to make an object called cross.xml in the object editor and save it before this example will work
 XMLObj("cross.xml","cross1",3,0,0);//creates the first instance of cross.xml at the coordinates provided the instace name is cross1

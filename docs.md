@@ -136,4 +136,6 @@ mv("a",vars["myobj"].xspeed,0,0);
 //you can use any of the primitive types: Sphere Capsule Cylinder Cube Plane
 //Note: these primitives cannot be cleared with the clear button. Since this is somewhat advanced unity3d stuff, I will let you figure it out by reading the unity documentation. This and other such functionality is particularly useful for Linux users that want to make Unity3d programs in Linux. And remember: "With lots of power comes lots of responsibility"
 var sphere=GameObject.CreatePrimitive(PrimitiveType.Sphere);
+sphere.name="MyNewSphere1";
+cubes.push(sphere);
 <pre>

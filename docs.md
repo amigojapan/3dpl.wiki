@@ -111,7 +111,9 @@ an(name : String, x : float, y : float, z : float)//Change euler angle, argument
 //document later
 
 Advanced stuff:
-Colliders(available since 3dpl ge Beta 3.0). Colliders are cubes made in the Object Editor which where given a specific name before being placed on an object. Collider names that start with the name collider will be invisible during the game.
+Colliders(available since 3dpl ge Beta 3.0). Colliders are cubes made in the Object Editor which where
+ given a specific name before being placed on an object. Collider names that start with the name collider
+ will be invisible during the game.
 if you want visible colliders, give it any other name.
 
 cdcm(Obj:GameObject, ColliderName : String):boolean Collision Detecter Collider with Map (available since 3dpl ge Beta 3.0)

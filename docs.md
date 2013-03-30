@@ -111,6 +111,23 @@ an(name : String, x : float, y : float, z : float)//Change euler angle, argument
 //document later
 
 Advanced stuff:
+Colliders(available since 3dpl ge Beta 3.0). Colliders are cubes made in the Object Editor which where given a specific name before being placed on an object. Collider names that start with the name collider will be invisible during the game.
+if you want visible colliders, give it any other name.
+
+cdcm(Obj:GameObject, ColliderName : String):boolean Collision Detecter Collider with Map (available since 3dpl ge Beta 3.0)
+//This function prevents objects from going thru walls and the floor on maps
+//this example can be found in the Update function of the Car Simulator 4 program
+if (Input.GetKey (KeyCode.UpArrow)&&!cdcm(vars["car"],"collider_front")) {//this will only move the car if the front collider is not touching the map
+    mv("car0",0,0,10);
+    rotate_tires();
+}
+
+cdcgo(Obj:GameObject):boolean Collision Detecter camera game object (available since 3dpl ge Beta 3.0)
+//this example can be found in the Update function of the DUNGEON 3 program
+if(cdcgo(vars["spider1"]))//if the spider still exists and the camera colides with the spider then:
+  sp("camera",0,1,-10);//set player to beginning of level(he died)
+
+
 
 //Example of how to use classes in 3dpl
 //Declarations:

@@ -8,7 +8,6 @@ Most Unity3D "JavaScript" commands should work in 3dpl, C# commands will not wor
 Also, most regular JavaScript commands also work in 3dpl, like for loops and while loops
 if statements function declarations and so on. There are some exceptions.
 
-commands used in declarations:
 qb(name : String,x,y,z); //create cube
 qb("mycube",0,0,0);
 
@@ -69,8 +68,6 @@ Map(FileName:String,InstanceName:String,x:float, y:float, z:float)
  original names set in the map editor
 You can find an example of how this function is used in the Car Simulator 5 program and other programs.
 
-commands used in update function:
-
 mv(name : String, x : float, y : float, z : float) //moves a cube (or Object) by a certain ammount  
 mv("mycube",10,0,0);//this will move the cube by 10 to the right each frame
 mv("camera",10,0,0);//this will move the camera by 10 to the right erotateach frame
@@ -115,6 +112,20 @@ sc("rectangle",3,1,0);
 an(name : String, x : float, y : float, z : float)//Change euler angle, argument must be from 0 to 360 degrees
 //document later
 
+Audio(Music and sound) available since 3dpl ge Beta 3.1
+AttachSound(CubeName : String, FileName : String) //attaches sound to an object cube or the camera
+PlaySound(cubeName : String)//Plays sound attached to an object cube or camera
+PlaySoundLoop(cubeName : String)//Plays sound attached to an object cube or camera in loop mode
+StopSound(cubeName : String)//Stops a sound that is playing that is attached to to an object cube or camera
+SetPitch(cubeName : String, Pitch:float)//Sets the pitch of a sound that is attached to to an object cube
+ or camera
+SetVolume(cubeName : String, Volume:float)//Sets the volume of a sound that is attached to to an object cube or camera
+See the following programs for examples of how to use these functions:
+audio test 3
+audio test 4
+Car Simulator 5
+Helicopet Flight Simulator 3
+
 Advanced stuff:
 Colliders(available since 3dpl ge Beta 3.0). Colliders are cubes made in the Object Editor which where
  given a specific name before being placed on an object. Collider names that start with the name collider
@@ -134,7 +145,23 @@ cdcgo(Obj:GameObject):boolean Collision Detecter camera game object (available s
 if(cdcgo(vars["spider1"]))//if the spider still exists and the camera colides with the spider then:
   sp("camera",0,1,-10);//set player to beginning of level(he died)
 
+New collision detection funcions in 3dpl ge beta 3.1
+cdoocwc(Obj:GameObject, ColliderName : String):boolean 	//Collision Detecter Other objects's colider with camera
 
+//this is a snippet of DUNGEON 5 where these functions are used
+eq("Camera_Coliders0","camera");//make the camera colliders follow the camera
+if(cdoocwc(vars["trap1"],"collider_trap"))
+  sp("camera",0,1,-10);//set player to beginning of level(he died)
+if(cdcgo(vars["spider1"]))//if the spider still exists and the camera colides with the spider then:
+  sp("camera",0,1,-10);//set player to beginning of level(he died)
+if(cdcgo(vars["key"])) {//if the key still exists and the camera colides with the key then:
+  dl("keys");
+  mv("door2",0,100,0);
+}
+
+cdco(Obj1:GameObject, ColliderName : String,Obj2:GameObject):boolean //Collision Detecter Collider with
+ Object
+I have not used this function yet, but theoretically you should be able to use it to detect collision between two objects, for example if two missiles colide or two cars crash.
 
 //Example of how to use classes in 3dpl
 //Declarations:

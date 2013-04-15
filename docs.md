@@ -64,6 +64,11 @@ qb("test",-0.5,1,0);
 cl("test", Color.green);
 alpha("test", 0.5);
 
+Map(FileName:String,InstanceName:String,x:float, y:float, z:float)
+//Renders a map made in teh Map Editor, use "Original Names" as the InstanceName if you want to keep the
+ original names set in the map editor
+You can find an example of how this function is used in the Car Simulator 5 program and other programs.
+
 commands used in update function:
 
 mv(name : String, x : float, y : float, z : float) //moves a cube (or Object) by a certain ammount  
